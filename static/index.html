@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banking Management System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- LANDING PAGE -->
+    <div id="landing-page" class="view.active">
+        <header class="navbar">
+            <div class="logo">
+                <i class='bx bxs-component logo-icon'></i>
+                <span class="logo-text">Banking System</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="#about">About us</a>
+                <a href="#features">Features</a>
+                <a href="#accounts">Accounts</a>
+                <a href="#company">Company</a>
+                <a href="#insights">Insights</a>
+            </nav>
+            <div class="auth-buttons">
+                <button class="nav-login" onclick="openModal('login-modal')">Log in</button>
+                <button class="nav-signup" onclick="openModal('signup-modal')">Sign up</button>
+            </div>
+        </header>
+
+        <main class="hero-section animate-on-scroll">
+            <div class="hero-top">
+                <div class="hero-pill">
+                    <i class='bx bx-refresh'></i>
+                    <span>Trusted by 135,000+ customers worldwide for secure and seamless banking.</span>
+                </div>
+            </div>
+
+            <div class="hero-content">
+                <div class="hero-text-area">
+                    <h1 class="main-heading">Effortless banking,<br>total financial freedom</h1>
+                </div>
+                <div class="hero-subtext-area">
+                    <p class="sub-paragraph">Experience a smarter way to manage your money. Our Banking System provides secure, fast, and reliable financial services designed for modern users. From everyday transactions to long-term financial planning, we help you stay in control of your finances anytime, anywhere.</p>
+                    <div class="cta-row">
+                        <button class="btn btn-primary btn-cta" onclick="openModal('signup-modal')">Open an Account</button>
+                        <div class="avatar-group">
+                            <div class="avatars">
+                                <img src="https://i.pravatar.cc/100?img=1" class="avi" alt="user">
+                                <img src="https://i.pravatar.cc/100?img=2" class="avi" alt="user">
+                                <img src="https://i.pravatar.cc/100?img=3" class="avi" alt="user">
+                            </div>
+                            <span class="avatar-text"><strong>135K+</strong> New clients</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BENTO GRID -->
+            <section class="bento-grid animate-on-scroll">
+                <!-- Card 1 -->
+                <div class="bento-card bento-wide bento-bg1">
+                    <span class="bottom-label">Mobile banking<br>at your fingertips</span>
+                </div>
+                
+                <!-- Card 2 (Orange Credit Card Stack) -->
+                <div class="bento-card bento-tall bg-orange">
+                    <div class="card-logo">
+                        <i class='bx bxs-component'></i><span>Banking System</span> <i class='bx bx-wifi' style="float:right"></i>
+                    </div>
+                    
+                    <div class="card-details">
+                        <p class="card-type">Credit Card</p>
+                        <p class="card-number">&bull; &bull; &bull; &bull; &nbsp; &bull; &bull; &bull; &bull; &nbsp; &bull; &bull; &bull; &bull; &nbsp; 5769</p>
+                        <div class="card-bottom">
+                            <div class="card-name">
+                                <p>Alan</p>
+                                <p>Winklevoss</p>
+                            </div>
+                            <h2 class="visa-logo">VISA</h2>
+                        </div>
+                    </div>
+
+                    <div class="profile-widget">
+                        <img src="https://i.pravatar.cc/100?img=11" alt="Jerry Wick">
+                        <div class="pw-info">
+                            <strong>Jerry Wick</strong>
+                            <span>$329,394.23</span>
+                        </div>
+                        <div class="pw-actions">
+                            <i class='bx bx-show'></i>
+                            <i class='bx bx-grid-alt'></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 (Split Face and Card) -->
+                <div class="bento-card bento-tall bento-split">
+                    <div class="split-left bento-bg3">
+                        <span class="bottom-label white">Advising our<br>customers 24/7</span>
+                    </div>
+                    <div class="split-right">
+                        <img src="images/card3-cc.png" alt="Custom Cards" class="floating-img">
+                        <span class="bottom-label">Custom cards</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ABOUT US -->
+            <section id="about" class="content-section animate-on-scroll">
+                <h2>About Our Banking Platform</h2>
+                <p>Our Banking System is a modern digital banking platform designed to simplify financial management for individuals and businesses. We focus on providing secure transactions, real-time account management, and user-friendly financial tools.</p>
+                <p>With advanced security systems and a powerful banking infrastructure, we ensure that your financial data remains safe while delivering fast and efficient services. Our mission is to make banking simple, accessible, and reliable for everyone.</p>
+                <div class="mission-box">
+                    <strong>Our Mission:</strong> To provide innovative and secure financial solutions that empower people to manage their money with confidence.
+                </div>
+            </section>
+
+            <!-- FEATURES & EXTRA FEATURES -->
+            <section id="features" class="content-section animate-on-scroll">
+                <h2>Smart Banking Features</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class='bx bx-shield-quarter'></i>
+                        <h3>Secure Transactions</h3>
+                        <p>All financial transactions are protected with advanced encryption and authentication systems.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class='bx bx-user-circle'></i>
+                        <h3>Account Management</h3>
+                        <p>Easily manage your accounts, check balances, and track transaction history in real time.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class='bx bx-transfer'></i>
+                        <h3>Instant Money Transfer</h3>
+                        <p>Send and receive money instantly between accounts with secure payment processing.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class='bx bx-time'></i>
+                        <h3>24/7 Banking Access</h3>
+                        <p>Access your bank anytime from anywhere using our online banking system.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class='bx bx-history'></i>
+                        <h3>Transaction History</h3>
+                        <p>View detailed records of deposits, withdrawals, and transfers with clear tracking.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class='bx bx-support'></i>
+                        <h3>Customer Support</h3>
+                        <p>Our dedicated support system ensures quick help whenever you need assistance.</p>
+                    </div>
+                    <!-- Extra Features -->
+                    <div class="feature-card">
+                        <i class='bx bx-search-alt'></i>
+                        <h3>AI Fraud Detection</h3>
+                        <p>Advanced AI algorithms continuously monitor your account to prevent fraudulent activities.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class='bx bx-pie-chart-alt-2'></i>
+                        <h3>Spending Analytics</h3>
+                        <p>Visualize your spending habits with an interactive dashboard and improve your financial health.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class='bx bx-calculator'></i>
+                        <h3>Budget Planning Tool</h3>
+                        <p>Set budget limits, track your expenses, and achieve your financial goals efficiently.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class='bx bx-category'></i>
+                        <h3>Smart Categorization</h3>
+                        <p>Automatically categorize transactions to better understand where your money goes.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class='bx bx-lock-alt'></i>
+                        <h3>Secure OTP Auth</h3>
+                        <p>Multi-factor authentication using One-Time Passwords ensures maximum account security.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class='bx bx-briefcase'></i>
+                        <h3>Loan Calculator</h3>
+                        <p>Quickly calculate your loan eligibility and view estimated monthly EMI payments.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class='bx bx-line-chart'></i>
+                        <h3>Credit Score Tracking</h3>
+                        <p>Monitor your credit score seamlessly without leaving your banking application.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ACCOUNTS -->
+            <section id="accounts" class="content-section animate-on-scroll">
+                <h2>Choose the Right Account for You</h2>
+                <div class="accounts-grid">
+                    <div class="account-card">
+                        <h3>Savings Account</h3>
+                        <p>Designed for individuals who want to save money securely while earning interest.</p>
+                        <ul>
+                            <li><i class='bx bx-check'></i> Secure deposits</li>
+                            <li><i class='bx bx-check'></i> Easy withdrawals</li>
+                            <li><i class='bx bx-check'></i> Online banking access</li>
+                        </ul>
+                    </div>
+                    <div class="account-card bg-orange account-card-special">
+                        <h3>Current Account</h3>
+                        <p>Perfect for businesses and professionals who require frequent transactions and flexible banking services.</p>
+                    </div>
+                    <div class="account-card bento-bg3 account-card-special">
+                        <h3 class="white">Student Account</h3>
+                        <p class="white">A simple banking solution for students with low minimum balance and easy digital banking access.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- COMPANY -->
+            <section id="company" class="content-section animate-on-scroll">
+                <h2>Our Company</h2>
+                <p>We are a technology-driven financial services company dedicated to transforming the banking experience. By combining innovation with security, we provide digital banking solutions that meet the needs of modern customers.</p>
+                <p>Our team consists of financial experts, developers, and security specialists working together to deliver a reliable and scalable banking platform.</p>
+            </section>
+
+            <!-- INSIGHTS -->
+            <section id="insights" class="content-section animate-on-scroll">
+                <h2>Financial Insights & Resources</h2>
+                <p>Stay informed with the latest financial trends, banking tips, and money management strategies. Our insights section provides helpful articles and expert guidance to help you make smarter financial decisions.</p>
+                <div class="articles-list">
+                    <div class="article-item">
+                        <i class='bx bx-bulb'></i>
+                        <h4>5 Smart Ways to Manage Your Savings</h4>
+                    </div>
+                    <div class="article-item">
+                        <i class='bx bx-laptop'></i>
+                        <h4>How Digital Banking is Changing the Financial World</h4>
+                    </div>
+                    <div class="article-item">
+                        <i class='bx bx-lock'></i>
+                        <h4>Tips for Secure Online Transactions</h4>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="main-footer animate-on-scroll">
+            <div class="footer-content">
+                <h2>Banking System</h2>
+                <p>Secure | Reliable | Modern Digital Banking</p>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Banking System. All Rights Reserved.
+            </div>
+        </footer>
+    </div>
+
+    <!-- DASHBOARD VIEW -->
+    <div id="dashboard-container" class="dashboard-container" style="display:none;">
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <i class='bx bxs-component logo-icon-small'></i>
+                <h2>Banking System</h2>
+            </div>
+            <ul class="nav-links">
+                <li class="nav-item active" data-target="dashboard-view"><i class='bx bx-grid-alt'></i> Dashboard</li>
+                <li class="nav-item" data-target="create-account-view"><i class='bx bx-user-plus'></i> Open Account (Admin)</li>
+                <li class="nav-item" data-target="transactions-view"><i class='bx bx-transfer'></i> Transactions</li>
+                <li class="nav-item" data-target="history-view"><i class='bx bx-history'></i> All History</li>
+                <li class="nav-item admin-only-item" data-target="admin-logs-view"><i class='bx bx-shield-quarter'></i> Admin Logs</li>
+            </ul>
+            <div class="sidebar-footer">
+                <button id="logout-btn" class="btn btn-outline btn-block"><i class='bx bx-log-out'></i> Logout</button>
+            </div>
+        </nav>
+
+        <main class="main-content">
+            <header class="top-header">
+                <h2 id="page-title">Accounts Overview</h2>
+                <div class="user-profile">
+                    <span id="logged-in-user">Administrator</span>
+                    <div class="avatar"><i class='bx bxs-user'></i></div>
+                </div>
+            </header>
+
+            <div class="content-wrapper">
+                <!-- Dashboard View -->
+                <section id="dashboard-view" class="view-section active">
+                    <div class="stats-cards">
+                        <div class="stat-card">
+                            <i class='bx bx-wallet-alt stat-icon'></i>
+                            <div class="stat-info">
+                                <h3>Total Accounts</h3>
+                                <h1 id="total-accounts-count">0</h1>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <i class='bx bx-dollar-circle stat-icon'></i>
+                            <div class="stat-info">
+                                <h3>Current Balance</h3>
+                                <h1 id="total-balance-display">$0.00</h1>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <i class='bx bx-transfer-alt stat-icon'></i>
+                            <div class="stat-info">
+                                <h3>Recent Transactions</h3>
+                                <h1 id="recent-transactions-count">0</h1>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accounts-list">
+                        <div class="panel-header">
+                            <h3>Active Bank Accounts</h3>
+                            <button class="btn btn-sm btn-outline" onclick="loadAccounts()"><i class='bx bx-refresh'></i> Refresh</button>
+                        </div>
+                        <div class="table-responsive">
+                            <table id="accounts-table">
+                                <thead>
+                                    <tr>
+                                        <th>Account NO.</th>
+                                        <th>Holder Name</th>
+                                        <th>Type</th>
+                                        <th>Balance</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="accounts-tbody"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Create Account View -->
+                <section id="create-account-view" class="view-section" style="display:none;">
+                    <div class="form-card">
+                        <h3>Open New Bank Account</h3>
+                        <form id="create-account-form">
+                            <div class="form-row">
+                                <div class="input-group">
+                                    <label>Account Number</label>
+                                    <input type="text" id="ca-accNum" placeholder="e.g. 1003" required>
+                                </div>
+                                <div class="input-group">
+                                    <label>Account Holder Name</label>
+                                    <input type="text" id="ca-name" placeholder="Full Name" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="input-group">
+                                    <label>Account Type</label>
+                                    <select id="ca-type" required>
+                                        <option value="Savings">Savings Account</option>
+                                        <option value="Current">Current Account</option>
+                                    </select>
+                                </div>
+                                <div class="input-group">
+                                    <label>Initial Deposit ($)</label>
+                                    <input type="number" id="ca-deposit" min="0" step="0.01" placeholder="0.00" required>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary mt-3">Create Account</button>
+                        </form>
+                    </div>
+                </section>
+
+                <!-- Transactions View -->
+                <section id="transactions-view" class="view-section" style="display:none;">
+                    <div class="cards-grid">
+                        <div class="form-card">
+                            <h3>Deposit / Withdraw</h3>
+                            <div class="toggle-btns mb-2">
+                                <button type="button" class="btn btn-sm btn-primary toggle-dw active" data-action="deposit">Deposit</button>
+                                <button type="button" class="btn btn-sm btn-outline toggle-dw" data-action="withdraw">Withdraw</button>
+                            </div>
+                            <form id="dw-form">
+                                <input type="hidden" id="dw-action" value="deposit">
+                                <div class="input-group">
+                                    <label>Account Number</label>
+                                    <input type="text" id="dw-accNum" required>
+                                </div>
+                                <div class="input-group">
+                                    <label>Amount ($)</label>
+                                    <input type="number" id="dw-amount" min="1" step="0.01" required>
+                                </div>
+                                <button type="submit" class="btn btn-primary mt-2 btn-block" id="dw-submit-btn">Perform Deposit</button>
+                            </form>
+                        </div>
+
+                        <div class="form-card">
+                            <h3>Transfer Funds</h3>
+                            <form id="transfer-form">
+                                <div class="input-group">
+                                    <label>Sender Account Numb er</label>
+                                    <input type="text" id="tr-fromAcc" required>
+                                </div>
+                                <div class="input-group">
+                                    <label>Receiver Account Number</label>
+                                    <input type="text" id="tr-toAcc" required>
+                                </div>
+                                <div class="input-group">
+                                    <label>Amount to Transfer ($)</label>
+                                    <input type="number" id="tr-amount" min="1" step="0.01" required>
+                                </div>
+                                <button type="submit" class="btn btn-primary mt-2 btn-block">Process Transfer</button>
+                            </form>
+                        </div>
+                    </div>
+                    
+                    <div class="accounts-list mt-3">
+                         <div class="panel-header">
+                            <h3>My Transaction History</h3>
+                            <button class="btn btn-sm btn-outline" onclick="loadUserTransactions()"><i class='bx bx-refresh'></i></button>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="statements-table">
+                                <thead>
+                                    <tr>
+                                        <th>Txn ID</th>
+                                        <th>Date</th>
+                                        <th>Account</th>
+                                        <th>Type</th>
+                                        <th>Amount</th>
+                                        <th>Balance After</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="user-tx-tbody"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Global History View -->
+                <section id="history-view" class="view-section" style="display:none;">
+                    <div class="accounts-list">
+                        <div class="panel-header">
+                            <h3>Global Transaction Ledger</h3>
+                            <button class="btn btn-sm btn-outline" onclick="loadAllHistory()"><i class='bx bx-refresh'></i></button>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="statements-table">
+                                <thead>
+                                    <tr>
+                                        <th>Timestamp</th>
+                                        <th>Account</th>
+                                        <th>Transaction Type</th>
+                                        <th>Details</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="history-tbody"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Admin Logs View -->
+                <section id="admin-logs-view" class="view-section" style="display:none;">
+                    <div class="accounts-list">
+                        <div class="panel-header">
+                            <h3>Admin Activity Log</h3>
+                            <button class="btn btn-sm btn-outline" onclick="loadAdminLogs()"><i class='bx bx-refresh'></i></button>
+                        </div>
+                        <div class="table-responsive">
+                            <table class="statements-table">
+                                <thead>
+                                    <tr>
+                                        <th>Timestamp</th>
+                                        <th>Admin ID</th>
+                                        <th>Action</th>
+                                        <th>Target Account</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="admin-logs-tbody"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <!-- MODALS -->
+
+    <!-- Login Modal -->
+    <div id="login-modal" class="modal">
+        <div class="modal-box">
+            <span class="close-modal" onclick="closeModal('login-modal')">&times;</span>
+            <div class="modal-logo"><i class='bx bxs-component'></i> Banking System</div>
+            <h2>Welcome Back</h2>
+            <p class="modal-sub">Log in to manage your bank activities.</p>
+            <form id="login-form">
+                <div class="input-group">
+                    <label>Account No. / Username</label>
+                    <input type="text" id="username" placeholder="e.g. 5055 or admin" required>
+                </div>
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" id="password" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block mt-2">Log in</button>
+            </form>
+            <p class="switch-modal">New to our bank? <span onclick="switchModal('login-modal', 'signup-modal')">Sign up</span></p>
+        </div>
+    </div>
+
+    <!-- Sign Up Modal / New User Create Account -->
+    <div id="signup-modal" class="modal">
+        <div class="modal-box" style="max-width: 500px;">
+            <span class="close-modal" onclick="closeModal('signup-modal')">&times;</span>
+            <div class="modal-logo"><i class='bx bxs-component'></i> Banking System</div>
+            <h2>Create an Account</h2>
+            <p class="modal-sub">Sign up for a fresh banking experience.</p>
+            <form id="public-signup-form">
+                <div class="form-row">
+                    <div class="input-group">
+                        <label>Preferred Account No.</label>
+                        <input type="text" id="su-accNum" placeholder="e.g. 5055 (Your Login ID)" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Full Name</label>
+                        <input type="text" id="su-name" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="input-group">
+                        <label>Password</label>
+                        <input type="password" id="su-password" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Account Type</label>
+                        <select id="su-type" required>
+                            <option value="Savings">Savings Account</option>
+                            <option value="Current">Current Account</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="input-group">
+                        <label>Initial Deposit ($)</label>
+                        <input type="number" id="su-deposit" min="10" step="0.01" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block mt-2">Open My Account</button>
+            </form>
+            <p class="switch-modal">Already have an account? <span onclick="switchModal('signup-modal', 'login-modal')">Log in</span></p>
+        </div>
+    </div>
+
+    <!-- Mini Statement Modal -->
+    <div id="mini-stmt-modal" class="modal">
+        <div class="modal-box" style="max-width: 600px;">
+            <div class="modal-header">
+                <h2>Mini Statement: <span id="modal-acc-num"></span></h2>
+                <span class="close-modal" onclick="closeModal('mini-stmt-modal')">&times;</span>
+            </div>
+            <div class="table-responsive">
+                 <table class="statements-table">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Type</th>
+                            <th>Amount</th>
+                        </tr>
+                    </thead>
+                    <tbody id="mini-stmt-tbody"></tbody>
+                 </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Edit Account Modal -->
+    <div id="edit-account-modal" class="modal">
+        <div class="modal-box" style="max-width: 500px;">
+            <span class="close-modal" onclick="closeModal('edit-account-modal')">&times;</span>
+            <div class="modal-logo"><i class='bx bxs-component'></i> Banking System</div>
+            <h2>Edit Account Details</h2>
+            <p class="modal-sub">Update customer's name and account type.</p>
+            <form id="edit-account-form">
+                <input type="hidden" id="ea-accNum" required>
+                <div class="form-row">
+                    <div class="input-group">
+                        <label>Full Name</label>
+                        <input type="text" id="ea-name" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="input-group">
+                        <label>Account Type</label>
+                        <select id="ea-type" required>
+                            <option value="Savings">Savings Account</option>
+                            <option value="Current">Current Account</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block mt-2">Save Changes</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Deposit Modal -->
+    <div id="deposit-modal" class="modal">
+        <div class="modal-box" style="max-width: 400px;">
+            <span class="close-modal" onclick="closeModal('deposit-modal')">&times;</span>
+            <div class="modal-logo"><i class='bx bx-down-arrow-circle'></i> Deposit Funds</div>
+            <h2>Make a Deposit</h2>
+            <p class="modal-sub">Add funds to account: <strong id="dep-modal-acc"></strong></p>
+            <form id="deposit-form">
+                <input type="hidden" id="dep-accNum" required>
+                <div class="input-group">
+                    <label>Deposit Amount ($)</label>
+                    <input type="number" id="dep-amount" min="1" step="0.01" placeholder="e.g. 50.00" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block mt-2">Confirm Deposit</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Withdraw Modal -->
+    <div id="withdraw-modal" class="modal">
+        <div class="modal-box" style="max-width: 400px;">
+            <span class="close-modal" onclick="closeModal('withdraw-modal')">&times;</span>
+            <div class="modal-logo"><i class='bx bx-up-arrow-circle'></i> Withdraw Funds</div>
+            <h2>Make a Withdrawal</h2>
+            <p class="modal-sub">Withdraw from account: <strong id="with-modal-acc"></strong><br>Available: <strong id="with-modal-bal"></strong></p>
+            <form id="withdraw-form">
+                <input type="hidden" id="with-accNum" required>
+                <div class="input-group">
+                    <label>Withdraw Amount ($)</label>
+                    <input type="number" id="with-amount" min="1" step="0.01" placeholder="e.g. 20.00" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block mt-2">Confirm Withdrawal</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Full Statement Modal -->
+    <div id="full-stmt-modal" class="modal">
+        <div class="modal-box modal-large" style="max-width: 800px; width: 95%;">
+            <div class="modal-header" style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 20px;">
+                <h2>Account Statement: <span id="full-stmt-acc-num"></span></h2>
+                <span class="close-modal" onclick="closeModal('full-stmt-modal')" style="position:static;">&times;</span>
+            </div>
+            <div class="table-responsive" style="max-height: 400px; overflow-y: auto;">
+                 <table class="statements-table" style="width:100%; text-align:left; border-collapse:collapse;">
+                    <thead>
+                        <tr>
+                            <th style="padding:10px; border-bottom:1px solid #ccc;">Txn ID</th>
+                            <th style="padding:10px; border-bottom:1px solid #ccc;">Date & Time</th>
+                            <th style="padding:10px; border-bottom:1px solid #ccc;">Type</th>
+                            <th style="padding:10px; border-bottom:1px solid #ccc;">Amount</th>
+                            <th style="padding:10px; border-bottom:1px solid #ccc;">Balance After</th>
+                        </tr>
+                    </thead>
+                    <tbody id="full-stmt-tbody"></tbody>
+                 </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

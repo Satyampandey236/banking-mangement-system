@@ -1,0 +1,13 @@
+bin/
+*.class
+
+# Package Files
+*.jar
+*.war
+*.ear
+
+# IDE specific
+.idea/
+.vscode/
+*.iml
+*.log
